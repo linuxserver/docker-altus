@@ -10,6 +10,7 @@ RUN \
   apt-get update && \
   DEBIAN_FRONTEND=noninteractive \
   apt-get install -y \
+    git \
     nodejs \
     npm && \
   npm install -g corepack && \
