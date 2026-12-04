@@ -44,7 +44,6 @@ LABEL maintainer="thelamer"
 
 # title
 ENV TITLE=Altus \
-    NO_GAMEPAD=true \
     PIXELFLUX_WAYLAND=true
 
 COPY --from=build-stage /opt/altus /opt/altus
@@ -62,7 +61,6 @@ RUN \
     libatk-bridge2.0-0 \
     libgtk-3-0 \
     libnss3 && \
-  sed -i 's|</applications>|  <application title="Altus*" type="normal">\n    <maximized>yes</maximized>\n  </application>\n</applications>|' /etc/xdg/openbox/rc.xml && \
   printf "Linuxserver.io version: ${VERSION}\nBuild-date: ${BUILD_DATE}" > /build_version && \
   echo "**** cleanup ****" && \
   apt-get autoclean && \
