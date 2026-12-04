@@ -357,6 +357,7 @@ Once registered you can define the dockerfile to use with `-f Dockerfile.aarch64
 
 ## Versions
 
+* **04.12.26:** - Changes for Selkies 2.3.0 and built in window manager.
 * **17.11.26:** - Rebase to Ubuntu Resolute.
 * **03.04.26:** - Make Wayland default disable with PIXELFLUX_WAYLAND=false.
 * **21.03.26:** - Use Wayland ozone platform fixes scaling and acceleration.
