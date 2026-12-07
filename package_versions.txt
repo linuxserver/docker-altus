@@ -1,7 +1,7 @@
 NAME                            VERSION                                TYPE                      
 adduser                         3.153ubuntu1                           deb                        
 adwaita-icon-theme              50.0-1                                 deb                        
-altus                           5.8.5                                  npm                        
+altus                           5.9.0                                  npm                        
 apt                             3.2.1ubuntu0.1                         deb                        
 apt-transport-https             3.2.1ubuntu0.1                         deb                        
 apt-utils                       3.2.1ubuntu0.1                         deb                        
